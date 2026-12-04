@@ -1,0 +1,42 @@
+[
+    {
+        "id" : 1,
+        "clase" : "sesion-retrato",
+        "servicio" : "Sesión de retrato",
+        "imagen" : "./img/fotografia-retrato.png",
+        "descripcionCorta" : "Retratos naturales y expresivos en estudio o exterior, pensados para destacar tu esencia o perfil profesional.",
+        "descripcionLarga" : "Sesiones personalizadas en estudio con iluminación controlada o en locaciones al aire libre. Trabajamos con guía de poses y expresiones relajadas para lograr retratos auténticos, ideales para marca personal, redes profesionales o recuerdos individuales. Incluye selección y edición profesional en alta resolución."
+    },
+    {
+        "id" : 2,
+        "clase" : "fotografia-gastronomica",
+        "servicio" : "Fotografía gastronómica",
+        "imagen" : "./img/fotografia-gastronomica.png",
+        "descripcionCorta" : "Imágenes tentadoras con iluminación cuidada que resaltan texturas y colores para cartas, redes y delivery.",
+        "descripcionLarga" : "Producción fotográfica diseñada para despertar el apetito y destacar la identidad de tu propuesta culinaria. Cuidamos la composición, la iluminación y el estilismo de cada plato o bebida. Entregamos el material optimizado tanto para cartas impresas como para redes sociales y plataformas de delivery."
+    },
+    {
+        "id" : 3,
+        "clase" : "fotografia-productos",
+        "servicio" : "Fotografía de productos",
+        "imagen" : "./img/fotografia-objeto.png",
+        "descripcionCorta" : "Tomas nítidas y atractivas de tus artículos sobre fondo limpio o ambientado para potenciar tus ventas online.",
+        "descripcionLarga" : "Imágenes comerciales pensadas para resaltar los detalles, materiales y terminaciones de tus artículos. Realizamos tomas sobre fondo blanco puro para catálogos y tiendas online, así como producciones ambientadas para campañas en redes. Incluye retoque de color y entrega en formatos listos para publicar."
+    },
+    {
+        "id" : 4,
+        "clase" : "fotografia-locacion",
+        "servicio" : "Fotografía de locación",
+        "imagen" : "./img/fotografia-locacion.png",
+        "descripcionCorta" : "Capturamos la amplitud, luz y arquitectura de espacios comerciales, inmobiliarios o turísticos con gran detalle.",
+        "descripcionLarga" : "Relevamiento visual de espacios interiores y exteriores para arquitectura, desarrollos inmobiliarios, hotelería o locales comerciales. Utilizamos lentes gran angulares y técnicas de equilibrio de luz natural y artificial para transmitir amplitud, calidez y fidelidad en cada ambiente."
+    },
+    {
+        "id" : 5,
+        "clase" : "cobertura-eventos",
+        "servicio" : "Cobertura de eventos",
+        "imagen" : "./img/fotografia-eventos.png",
+        "descripcionCorta" : "Registro espontáneo y profesional de los momentos clave de tus eventos sociales o corporativos.",
+        "descripcionLarga" : "Documentación integral de eventos sociales, lanzamientos, conferencias y encuentros corporativos. Combinamos planos generales del ambiente con retratos espontáneos de los protagonistas e invitados, sin interrumpir el desarrollo del evento. Entrega de galería digital editada en plazos ágiles."
+    }
+]

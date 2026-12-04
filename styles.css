@@ -1,0 +1,610 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+BE+WAL+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Montserrat:ital,wght@0,450;1,450&family=Playwrite+BE+WAL+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Caveat", cursive;
+    
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    border: 3px solid black;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 1%;
+    padding-inline: 4% 8%;
+    background-color: #e8dfce;
+    box-shadow: 0 5px 10px;
+    z-index: 999;
+    position: sticky;
+    top: 0px;
+    left: 0px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.navbar li {
+    list-style: none;
+    padding: 0 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 850;
+    color: #bc532c;
+}
+
+.navbar a:hover {
+    color: #66b5b3;
+}
+
+@media (max-width: 850px) {
+    .navbar a {
+        font-size: 1.5rem;
+    }
+
+    .navbar li {
+        padding: 0 12px;    
+    }
+
+    .header {
+        padding-inline: 4%;
+    }
+}
+
+@media (max-width: 550px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .navbar a {
+        font-size: 1.2rem;
+    }
+
+    .navbar li {
+        padding: 0 8px;    
+    }
+
+    .header {
+        padding-inline: 3%;
+    }
+}
+
+.main {
+    background-color: #e8dfce;
+}
+
+.footer {
+    background-color: #e8dfce;
+}
+
+/* Sección del body */
+
+.frases {
+    background-image: url('./img/foto-frase.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 2rem 5%;
+    box-sizing: border-box;
+}
+
+.frases .logo-transparente {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    z-index: 1;
+}
+
+.frases .logo-transparente img {
+    width: 250px;
+    height: auto;
+}
+
+.frases .frases-iniciales {
+    width: 100%;
+    color: #e8dfce;
+    text-align: center;
+    z-index: 1;
+}
+
+.frases .frases-iniciales h1 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin: 0;
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.nosotros {
+    background-color: #bc532c;
+    display: flex;
+    justify-content: space-evenly;
+    height: 100vp;
+    width: 100%;
+    padding: 5%;
+}
+
+.nosotros .foto-nosotros {
+    width: 50%;
+    height: auto;
+}
+
+.nosotros .foto-nosotros img {
+    width: 100%;
+    height: 100%;
+    position: center;
+    border: 10px solid #e8dfce;
+    object-fit: cover;
+}
+
+.texto-nosotros {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding: 1%;
+    width: 50%;
+    font-size: 2.35rem;
+}
+
+.texto-nosotros h1 {
+    padding: 5%;
+}
+
+@media (max-width: 1440px) {
+    .frases .frases-iniciales h1 {
+        font-size: 2.6rem;
+    }
+    
+    .texto-nosotros {
+        font-size: 1.9rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .frases .frases-iniciales h1 {
+        font-size: 2.2rem;
+    }
+    
+    .texto-nosotros {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 850px) {
+    .frases .logo-transparente img {
+        width: 200px;
+    }
+
+    .frases .frases-iniciales h1 {
+        font-size: 1.8rem;
+    }
+    
+    .nosotros {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nosotros .foto-nosotros {
+        width: 80%;
+        height: auto;
+    }
+
+    .texto-nosotros {
+        width: 80%;
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .frases .logo-transparente img {
+        width: 160px;
+    }
+
+    .frases .frases-iniciales h1 {
+        font-size: 1.4rem;
+    }
+    
+    .texto-nosotros {
+        font-size: 1.2rem;
+    }
+}
+
+.titulo-claro {
+    display: flex;
+    font-size: 5rem;
+    justify-content: center;
+    color: #e8dfce;
+}
+
+.titulo-obscuro {
+    display: flex;
+    font-size: 5rem;
+    justify-content: center;
+    color: #bc532c;
+}
+
+.descripcion-nosotros {
+    display: flex;
+    flex-direction: column;
+    font-size: 70%;
+    justify-content: center;
+    color: #e8dfce;
+}
+
+.mensaje-inicial-contacto {
+    background-color: #e8dfce;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 5%;
+}
+
+.foto-formulario {
+    width: 45%;
+    height: auto;
+    border: 2px solid #bc532c;
+}
+
+.foto-formulario img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.seccion-formulario-de-contacto {
+    background-color: #e8dfce;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 5%;
+    /* border: 5px solid black; */
+}
+
+.formulario {
+    display: flex;
+    position: sticky;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 45%;
+    padding: 5%;
+    /* border: 5px solid black; */
+}
+
+.formulario h2 {
+    color: #bc532c;
+    font-size: 1.5rem;
+}
+
+.form select, input, textarea {
+    display: flex;
+    position: sticky;
+    width: 100%;
+    max-width: 100%;
+    font-size: 1.5rem;
+    padding: 1%;
+    margin-bottom: 3%;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #bc532c;
+    border: 2px solid #bc532c;
+}
+
+select option[disabled] {
+    color: #d1be9d;
+}
+
+textarea {
+    display: flex;
+    height: 30vh;
+}
+
+form ::placeholder {
+    color: #d1be9d;
+}
+
+.form button {
+    display: flex;
+    width: 25%;
+    height: 7%;
+    color: #bc532c;
+    font-size: 2.3rem;
+    padding: 1%;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #bc532c;
+}
+
+.contenedor-boton {
+    display: flex;
+    justify-content: flex-end;
+}
+
+@media (max-width: 1200px) {
+    .form select, input, textarea, 
+    .formulario h2 {
+        font-size: 1rem;
+    }
+    .form button {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 850px) {
+    .seccion-formulario-de-contacto {
+        flex-direction: column;
+    }
+
+    .formulario {
+        width: 80%;
+    }
+}
+
+.servicios {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    padding: 5vh;
+}
+
+.frase-servicios {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 5vh;
+    font-size: 2.3rem;
+    color: #bc532c;
+}
+
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: max-content;
+    gap: 16px;
+    row-gap: 24px;
+    width: 90%;
+    height: max-content;
+    overflow: hidden;
+}
+
+.contenedor-servicios img {
+    width: 100%;
+    height: auto;
+}
+
+.texto-en-tarjeta {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 3%;
+    color: #bc532c;
+}
+
+.contenedor-servicios article h2 {
+    margin: 0;
+    text-align: center;
+    font-size: 2.4rem;
+    color: #bc532c;
+}
+
+.contenedor-servicios article p {
+    margin: 0;
+    text-align: center;
+    font-size: 1.5rem;
+    line-height: 1.4;
+    color: #bc532c;
+}
+
+.boton-tarjeta {
+    font-size: 1.5rem;
+    padding-inline: 3%;
+    color: #bc532c;
+    background-color: #fff;
+}
+
+.sesion-retrato {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    grid-column: 1 / 3;
+    border: 2px solid #bc532c;
+    border-radius: 20px;
+    aspect-ratio: 3 / 4;
+}
+
+.fotografia-gastronomica {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    grid-column: 3 / 5;
+    border: 2px solid #bc532c;
+    border-radius: 20px;
+    aspect-ratio: 3 / 4;
+}
+
+.fotografia-productos {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    grid-column: 5 / 7;
+    border: 2px solid #bc532c;
+    border-radius: 20px;
+    aspect-ratio: 3 / 4;
+}
+
+.fotografia-locacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    grid-column: 2 / 4;
+    border: 2px solid #bc532c;
+    border-radius: 20px;
+    aspect-ratio: 3 / 4;
+
+}
+
+.cobertura-eventos {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    grid-column: 4 / 6;
+    border: 2px solid #bc532c;
+    border-radius: 20px;
+    aspect-ratio: 3 / 4;
+}
+
+/* estilo al tocar el botón "más información" */
+
+.fondo-mas-informacion {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    z-index: 1000;
+}
+
+.oculto {
+    display: none;
+}
+
+.nota-mas-informacion {
+    position: relative;
+    background-color: #fff;
+    border: 2px solid #bc532c;
+    border-radius: 20px;
+    padding: 2rem;
+    max-width: 550px;
+    width: 100%;
+    color: #bc532c;
+    text-align: center;
+}
+
+.nota-mas-informacion h2 {
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.nota-mas-informacion p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+.boton-cerrar {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #bc532c;
+    cursor: pointer;
+}
+
+@media (max-width: 1400px) {
+    .contenedor-servicios article h2 {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .contenedor-servicios {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .contenedor-servicios article h2 {
+        font-size: 1.5rem;
+    }
+
+    .sesion-retrato {
+        grid-column: 1 / 3;
+    }
+
+    .fotografia-gastronomica {
+        grid-column: 3 / 5;
+    }
+
+    .fotografia-productos {
+        grid-column: 1 / 3;
+    }
+
+    .fotografia-locacion {
+        grid-column: 3 / 5;
+    }
+
+    .cobertura-eventos {
+        grid-column: 2 / 4;
+    }
+}
+
+@media (max-width: 850px) {
+    .contenedor-servicios article h2 {
+        font-size: 1.3rem;
+    }
+
+    .contenedor-servicios article p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-servicios article h2 {
+        font-size: 1.5rem;
+    }
+
+    .sesion-retrato,
+    .fotografia-gastronomica,
+    .fotografia-productos,
+    .fotografia-locacion,
+    .cobertura-eventos {
+        grid-column: 1 / 2;
+        aspect-ratio: auto;
+        gap: 1rem;
+    }
+}
