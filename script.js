@@ -3,8 +3,10 @@ const masInformacion = document.getElementById("mas-informacion");
 const tituloMasInformacion = document.getElementById("titulo-mas-informacion");
 const descripcionMasInformacion = document.getElementById("descripcion-mas-informacion");
 const botonCerrarMasInformacion = document.getElementById("cerrar-mas-informacion");
+const botonConsultarServicio = document.getElementById("consultar-servicio");
 
 let listaServicios = [];
+let idServicioActual = null;
 
 fetch("servicios.json")
   .then(response => response.json())
@@ -52,6 +54,7 @@ contenedor.addEventListener("click", (e) => {
     const servicioElegido = listaServicios.find(item => item.id === idBuscado);
 
     if (servicioElegido) {
+      idServicioActual = servicioElegido.id;
       tituloMasInformacion.textContent = servicioElegido.servicio;
       descripcionMasInformacion.textContent = servicioElegido.descripcionLarga;
       masInformacion.classList.remove("oculto");
@@ -66,5 +69,20 @@ botonCerrarMasInformacion.addEventListener("click", () => {
 masInformacion.addEventListener("click", (e) => {
   if (e.target === masInformacion) {
     masInformacion.classList.add("oculto");
+  }
+});
+
+botonConsultarServicio.addEventListener("mouseover", () => {
+  botonConsultarServicio.classList.add("boton-activo");
+});
+
+botonConsultarServicio.addEventListener("mouseout", () => {
+  botonConsultarServicio.classList.remove("boton-activo");
+});
+
+botonConsultarServicio.addEventListener("click", () => {
+  if (idServicioActual) {
+    localStorage.setItem("servicioSeleccionado", idServicioActual);
+    window.location.href = "pages/contacto.html";
   }
 });
