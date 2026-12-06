@@ -410,6 +410,12 @@ form ::placeholder {
     justify-content: flex-end;
 }
 
+.contenedor-boton button.boton-activo {
+    background-color: #bc532c;
+    color: #e8dfce; /* o #ffffff si lo querés blanco puro */
+    transform: scale(1.05);
+}
+
 @media (max-width: 1200px) {
     .form select, input, textarea, 
     .formulario h2 {
@@ -601,7 +607,7 @@ form ::placeholder {
 
 .nota-mas-informacion {
     position: relative;
-    background-color: #fff;
+    background-color: #e8dfce;
     border: 2px solid #bc532c;
     border-radius: 20px;
     padding: 2rem;
@@ -609,7 +615,7 @@ form ::placeholder {
     max-height: 70vh;
     width: 100%;
     overflow-y: auto;
-    box-sizing: border-box;    
+    box-sizing: border-box;   
     color: #bc532c;
     text-align: center;
 }
@@ -635,6 +641,10 @@ form ::placeholder {
     font-size: 2rem;
     color: #bc532c;
     cursor: pointer;
+}
+
+#consultar-servicio {
+    margin-top: 2rem;
 }
 
 @media (max-width: 1400px) {
