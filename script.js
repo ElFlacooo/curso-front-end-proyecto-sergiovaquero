@@ -23,7 +23,6 @@ fetch("servicios.json")
     `).join('');
   });
 
-// Cuando el mouse entra a una tarjeta o a un botón
 contenedor.addEventListener("mouseover", (e) => {
   const card = e.target.closest("article");
   if (card) {
@@ -35,10 +34,8 @@ contenedor.addEventListener("mouseover", (e) => {
   }
 });
 
-// Cuando el mouse sale de la tarjeta o del botón
 contenedor.addEventListener("mouseout", (e) => {
   const card = e.target.closest("article");
-  // Verificamos que el mouse realmente haya salido de la card y no solo pasado a un hijo interno
   if (card && !card.contains(e.relatedTarget)) {
     card.classList.remove("card-activa");
   }
