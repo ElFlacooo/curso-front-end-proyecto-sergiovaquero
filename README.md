@@ -1,4 +1,4 @@
-Trabajo en proceso de entrega final (faltan pulir y agregar varias cosas de la página de contacto y del navbar)
+Trabajo en proceso de entrega final (actualización al 6/12: solo me faltaría agregar la página de Portfolio, que será un carrusel con imágenes de cada servicio)
 
 Estudiante: Sergio Vaquero
 curso: Front-End Js
