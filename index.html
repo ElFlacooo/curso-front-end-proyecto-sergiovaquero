@@ -11,22 +11,23 @@
 
 <body>
     <header class="header">
-        <a href="index.html">
+        <a href="#frases" class="marca-navbar">
             <img src="img/Logo.png" alt="Logo ZcFotografía" style="width: 75px;">
+            <span>ZcFotografía</span>
         </a>
         <div>
             <ul class="navbar">
                 <li>
-                    <a href="index.html">Inicio</a>
+                    <a href="#frases">Inicio</a>
                 </li>
                 <li>
-                    <a href="">Nosotros</a>
+                    <a href="#nosotros">Nosotros</a>
+                </li>
+                <li>
+                    <a href="#servicios">Servicios</a>
                 </li>
                 <li>
                     <a href="">Portfolio</a>
-                </li>
-                <li>
-                    <a href="">Servicios</a>
                 </li>
                 <li>
                     <a href="pages/contacto.html">Contacto</a>
@@ -37,9 +38,10 @@
 
     <main class="main">
                                         <!-- Sección de logo y frase sobre foto -->
-        <section class="frases">
+        <section id="frases" class="frases">
             <div class="logo-transparente">
                 <img src="img/Logo sin fondo.png" alt="Logo transparente">
+                <span class="nombre-marca-portada">ZcFotografía</span>
             </div>
             <div class="frases-iniciales">
                 <h1>
@@ -51,7 +53,7 @@
         </section>
 
                                         <!-- Sección de About con foto -->
-        <section class="nosotros">
+        <section id="nosotros" class="nosotros">
             <div class="foto-nosotros">
                 <img src="img/foto-about.png" alt="Foto pareja desde arriba" style="width: 100%;">
             </div>
@@ -71,7 +73,7 @@
         </section>
 
                                         <!-- Sección de tarjetas de servicios -->
-        <section class="servicios">
+        <section id="servicios" class="servicios">
             <div class="frase-servicios">
                 <h1>Servicios</h1>
             </div>
@@ -90,7 +92,8 @@
     </main>
 
     <footer class="footer">
-        
+        <p>&copy; 2026 <strong>ZcFotografía</strong> - Todos los derechos reservados.</p>
+        <p class="footer-subtexto">Fotografía profesional | Buenos Aires, Argentina</p>    
     </footer>
 
     <script src="script.js"></script>
