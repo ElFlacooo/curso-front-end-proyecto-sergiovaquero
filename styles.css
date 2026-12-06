@@ -20,8 +20,9 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
     padding-block: 1%;
-    padding-inline: 4% 8%;
+    padding-inline: 4%;
     background-color: #e8dfce;
     box-shadow: 0 5px 10px;
     z-index: 999;
@@ -53,36 +54,77 @@ body {
     color: #66b5b3;
 }
 
-@media (max-width: 850px) {
+.marca-navbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #bc532c;
+    font-size: 1.5rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.marca-navbar img {
+    width: 60px;
+    height: auto;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+@media (max-width: 1100px) {
     .navbar a {
         font-size: 1.5rem;
     }
 
     .navbar li {
-        padding: 0 12px;    
+        padding: 0 12px;
     }
 
+    .marca-navbar {
+        font-size: 1.3rem;
+    }
+
+    .marca-navbar img {
+        width: 50px;
+    }
+}
+
+@media (max-width: 850px) {
     .header {
-        padding-inline: 4%;
+        flex-direction: column;
+        gap: 10px;
+        padding-block: 12px;
+    }
+
+    .navbar a {
+        font-size: 1.3rem;
+    }
+
+    .navbar li {
+        padding: 0 10px;
     }
 }
 
 @media (max-width: 550px) {
-    .header {
-        flex-direction: column;
-        gap: 10px;
+    .navbar {
+        flex-wrap: wrap;
+        gap: 8px 0;
     }
-    
+
     .navbar a {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
     }
 
     .navbar li {
-        padding: 0 8px;    
+        padding: 0 8px;
     }
 
-    .header {
-        padding-inline: 3%;
+    .marca-navbar img {
+        width: 45px;
     }
 }
 
@@ -105,6 +147,7 @@ body {
     flex-direction: column;
     justify-content: space-evenly;
     align-items: center;
+    gap: 2.5rem;
     min-height: 100vh;
     width: 100%;
     padding: 2rem 5%;
@@ -113,7 +156,9 @@ body {
 
 .frases .logo-transparente {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
     width: 100%;
     z-index: 1;
 }
@@ -121,6 +166,16 @@ body {
 .frases .logo-transparente img {
     width: 250px;
     height: auto;
+    display: block;
+}
+
+.nombre-marca-portada {
+    color: #e8dfce;
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-top: -60px;
 }
 
 .frases .frases-iniciales {
@@ -196,6 +251,11 @@ body {
 }
 
 @media (max-width: 850px) {
+    .nombre-marca-portada {
+        font-size: 1.8rem;
+        margin-top: -50px;
+    }
+    
     .frases .logo-transparente img {
         width: 200px;
     }
@@ -221,6 +281,11 @@ body {
 }
 
 @media (max-width: 550px) {
+    .nombre-marca-portada {
+        font-size: 1.4rem;
+        margin-top: -40px;
+    }
+    
     .frases .logo-transparente img {
         width: 160px;
     }
@@ -390,8 +455,8 @@ form ::placeholder {
     gap: 16px;
     row-gap: 24px;
     width: 90%;
+    padding: 24px;
     height: max-content;
-    overflow: hidden;
 }
 
 .contenedor-servicios img {
@@ -492,6 +557,31 @@ form ::placeholder {
     aspect-ratio: 3 / 4;
 }
 
+/* Para resaltar las tarjetas de servicios */
+
+.contenedor-servicios article {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boton-tarjeta {
+    cursor: pointer;
+    border: 2px solid #bc532c;
+    border-radius: 10px;
+    padding: 0.4rem 1rem;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.card-activa {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(188, 83, 44, 0.35);
+}
+
+.boton-activo {
+    background-color: #bc532c;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
 /* estilo al tocar el botón "más información" */
 
 .fondo-mas-informacion {
@@ -515,19 +605,23 @@ form ::placeholder {
     border: 2px solid #bc532c;
     border-radius: 20px;
     padding: 2rem;
-    max-width: 550px;
+    max-width: 70%;
+    max-height: 70vh;
     width: 100%;
+    overflow-y: auto;
+    box-sizing: border-box;    
     color: #bc532c;
     text-align: center;
 }
 
 .nota-mas-informacion h2 {
     margin-top: 0;
-    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    font-size: 3rem;
 }
 
 .nota-mas-informacion p {
-    font-size: 1.1rem;
+    font-size: 2rem;
     line-height: 1.5;
     margin-bottom: 0;
 }
@@ -577,6 +671,18 @@ form ::placeholder {
     .cobertura-eventos {
         grid-column: 2 / 4;
     }
+
+    .nota-mas-informacion {
+        max-width: 80%;
+    }
+
+    .nota-mas-informacion h2 {
+        font-size: 2.4rem;
+    }
+
+    .nota-mas-informacion p {
+        font-size: 1.6rem;
+    }
 }
 
 @media (max-width: 850px) {
@@ -586,6 +692,19 @@ form ::placeholder {
 
     .contenedor-servicios article p {
         font-size: 0.95rem;
+    }
+
+    .nota-mas-informacion {
+        max-width: 88%;
+        padding: 2.5rem 1.8rem;
+    }
+
+    .nota-mas-informacion h2 {
+        font-size: 2rem;
+    }
+
+    .nota-mas-informacion p {
+        font-size: 1.3rem;
     }
 }
 
@@ -607,4 +726,40 @@ form ::placeholder {
         aspect-ratio: auto;
         gap: 1rem;
     }
+
+    .nota-mas-informacion {
+        max-width: 92%;
+        max-height: 80vh;
+        padding: 2.2rem 1.2rem;
+    }
+
+    .nota-mas-informacion h2 {
+        font-size: 1.6rem;
+    }
+
+    .nota-mas-informacion p {
+        font-size: 1.1rem;
+    }
+}
+
+.footer {
+    width: 100%;
+    background-color: #bc532c;
+    color: #e8dfce;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.footer .footer-subtexto {
+    font-size: 0.85rem;
+    opacity: 0.9;
 }
