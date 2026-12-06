@@ -83,6 +83,6 @@ botonConsultarServicio.addEventListener("mouseout", () => {
 botonConsultarServicio.addEventListener("click", () => {
   if (idServicioActual) {
     localStorage.setItem("servicioSeleccionado", idServicioActual);
-    window.location.href = "pages/contacto.html";
+    window.location.href = "../pages/contacto.html";
   }
 });
